@@ -10,7 +10,7 @@ abstract: >-
 #cover:    
 presentations: AFA (Poster, scheduled), 10th CCER Summer Institute, CUHK
 #authors:
-links: 
-    PDF: /assets/files/Shao_FST.pdf
+#links: 
+    #PDF: /assets/files/Shao_FST.pdf
 
 ---
